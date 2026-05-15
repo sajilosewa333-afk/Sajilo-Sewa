@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAJILO SEWA - Easy Support for Nepali in Japan</title>
+<style>
+:root{--main:#0f766e;--dark:#0f172a;--gold:#f59e0b;--red:#dc2626;--blue:#2563eb;--green:#16a34a}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f1f5f9;color:#111827}
+header{background:linear-gradient(135deg,#0f766e,#134e4a);color:white;text-align:center;padding:38px 18px}
+header h1{font-size:42px;margin:0}
+header p{font-size:18px;margin:9px 0}
+nav{background:white;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);position:sticky;top:0;z-index:10}
+nav a{background:var(--main);color:white;text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:bold}
+.container{max-width:1150px;margin:auto;padding:22px}
+.card{background:white;border-radius:16px;padding:22px;margin-bottom:20px;box-shadow:0 3px 14px rgba(0,0,0,.08)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.service{background:#ecfdf5;border-left:6px solid var(--main);padding:15px;border-radius:10px;font-weight:bold}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;color:white;padding:14px 20px;border-radius:10px;font-weight:bold}
+.call{background:var(--blue)}.whatsapp{background:var(--green)}.gmail{background:var(--red)}.form{background:var(--gold);color:#111}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;margin:7px 0 13px;font-size:15px}
+button{background:var(--main);color:white;border:none;padding:13px 18px;border-radius:8px;cursor:pointer;font-weight:bold}
+textarea{min-height:95px}
+.note{background:#fffbeb;border:1px solid #fcd34d;padding:12px;border-radius:10px}
+.copybox{background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:14px;white-space:pre-wrap}
+footer{background:var(--dark);color:white;text-align:center;padding:22px;margin-top:30px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🇯🇵 SAJILO SEWA 🇳🇵</h1>
+  <p>Easy Support for Nepali in Japan</p>
+  <p>Visa • Translation • Student Consultancy • Job Matching • Document Help</p>
+  <p>📞 070-8538-1061 | 📧 sajilosewa333@gmail.com</p>
+  <div class="btns">
+    <a class="btn call" href="tel:+817085381061">📞 Call Now</a>
+    <a class="btn whatsapp" href="https://wa.me/817085381061" target="_blank">💬 WhatsApp</a>
+    <a class="btn gmail" href="mailto:sajilosewa333@gmail.com">📧 Email</a>
+    <a class="btn form" href="#inquiry">📝 Inquiry</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#documents">Documents</a>
+  <a href="#inquiry">Inquiry</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="services" class="card">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="service">✅ Dependent Visa Support</div>
+    <div class="service">✅ Visa Renewal Support</div>
+    <div class="service">✅ Document Translation</div>
+    <div class="service">✅ Student Consultancy</div>
+    <div class="service">✅ Job Matching</div>
+    <div class="service">✅ Resume / CV Support</div>
+    <div class="service">✅ Document Check & Guidance</div>
+    <div class="service">✅ Airport Pickup Support</div>
+    <div class="service">✅ Japanese Document Help</div>
+  </div>
+</section>
+
+<section id="documents" class="card">
+  <h2>Required Documents</h2>
+  <div class="grid">
+    <div>
+      <h3>Dependent Visa</h3>
+      <ul>
+        <li>Passport copy</li><li>Residence card copy</li><li>Photo</li>
+        <li>Marriage / relationship certificate</li><li>Juminhyo</li>
+        <li>Employment certificate</li><li>Salary slips</li><li>Tax certificates</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visa Renewal</h3>
+      <ul>
+        <li>Passport</li><li>Residence card</li><li>Photo</li>
+        <li>Employment contract</li><li>Employment certificate</li>
+        <li>Salary slips</li><li>Tax documents</li><li>Company documents if required</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Translation</h3>
+      <ul>
+        <li>Clear original document</li><li>Target language</li>
+        <li>Name spelling confirmation</li><li>Deadline</li><li>PDF/Word format request</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="inquiry" class="card">
+  <h2>Customer Inquiry</h2>
+  <p class="note">Customer ले तल information लेखेर WhatsApp वा Email बाट direct पठाउन सक्छ। Document upload को लागि Google Form link पछि यही ठाउँमा राख्न सकिन्छ।</p>
+
+  <div class="grid">
+    <div><label>Full Name</label><input id="name" placeholder="Your name"></div>
+    <div><label>Phone / WhatsApp</label><input id="phone" placeholder="Your phone"></div>
+    <div><label>Email</label><input id="email" placeholder="Your email"></div>
+    <div>
+      <label>Service Needed</label>
+      <select id="service">
+        <option>Dependent Visa Support</option>
+        <option>Visa Renewal Support</option>
+        <option>Document Translation</option>
+        <option>Student Consultancy</option>
+        <option>Job Matching</option>
+        <option>Resume / CV Support</option>
+        <option>Document Check & Guidance</option>
+        <option>Airport Pickup Support</option>
+        <option>Japanese Document Help</option>
+      </select>
+    </div>
+  </div>
+
+  <label>Message</label>
+  <textarea id="message" placeholder="Write your details here"></textarea>
+
+  <button onclick="sendWhatsApp()">Send by WhatsApp</button>
+  <button onclick="sendEmail()">Send by Email</button>
+</section>
+
+<section id="contact" class="card">
+  <h2>Contact SAJILO SEWA</h2>
+  <p>📞 Phone: <strong>070-8538-1061</strong></p>
+  <p>📧 Gmail: <strong>sajilosewa333@gmail.com</strong></p>
+  <div class="btns">
+    <a class="btn call" href="tel:+817085381061">📞 Direct Call</a>
+    <a class="btn whatsapp" href="https://wa.me/817085381061" target="_blank">💬 Direct WhatsApp</a>
+    <a class="btn gmail" href="mailto:sajilosewa333@gmail.com">📧 Direct Email</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Facebook / TikTok Post Text</h2>
+  <div class="copybox">🇯🇵 SAJILO SEWA 🇳🇵
+
+Japan मा visa, translation, document support चाहिएको छ?
+
+अब सजिलै online form fill गरेर service लिन सक्नुहुन्छ।
+
+✨ Our Services ✨
+
+✅ Dependent Visa Support
+✅ Visa Renewal Support
+✅ Document Translation
+✅ Student Consultancy
+✅ Job Matching
+✅ Resume / CV Support
+✅ Document Check & Guidance
+✅ Airport Pickup Support
+✅ Japanese Document Help
+
+📞 Contact: 070-8538-1061
+📧 Gmail: sajilosewa333@gmail.com
+
+SAJILO SEWA
+Easy Support for Nepali in Japan 🇯🇵</div>
+</section>
+
+</div>
+
+<footer>
+  SAJILO SEWA © 2026 | Easy Support for Nepali in Japan
+</footer>
+
+<script>
+function getInquiryText(){
+  const name=document.getElementById("name").value;
+  const phone=document.getElementById("phone").value;
+  const email=document.getElementById("email").value;
+  const service=document.getElementById("service").value;
+  const message=document.getElementById("message").value;
+  return `Namaste SAJILO SEWA,%0A%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email}%0AService: ${service}%0AMessage: ${message}`;
+}
+function sendWhatsApp(){
+  window.open("https://wa.me/817085381061?text="+getInquiryText(), "_blank");
+}
+function sendEmail(){
+  window.location.href="mailto:sajilosewa333@gmail.com?subject=SAJILO SEWA Inquiry&body="+getInquiryText();
+}
+</script>
+
+</body>
+</html>
